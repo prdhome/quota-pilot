@@ -1,5 +1,5 @@
 {
- "generated_at": 1795939779,
+ "generated_at": 1795941586,
  "mode": {
   "mode": "1",
   "hub": "opus",
@@ -11,55 +11,55 @@
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 26% used 5% surplus 21 (tight ≤ -15 or week left < 15; rich ≥ 8); 5h left 94%",
-  "codex:  rich — 5h left 91% week left 71% surplus 22",
+  "claude: rich — week elapsed 27% used 6% surplus 21 (tight ≤ -15 or week left < 15; rich ≥ 8); 5h left 83%",
+  "codex:  rich — 5h left 50% week left 65% surplus 16",
   "matrix: (rich,rich) → mode 1; override - → route delegate"
  ],
  "detail": {
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
-  "claude_left5": "94",
-  "claude_left7": "95",
+  "claude_left5": "83",
+  "claude_left7": "94",
   "claude_surplus": "21",
-  "claude_reset_h": "124",
-  "claude_proj7": "19",
-  "claude_runway_h": "839",
+  "claude_reset_h": "123",
+  "claude_proj7": "23",
+  "claude_runway_h": "700",
   "claude_cards": "1",
   "codex_raw": "rich",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
-  "codex_left5": "91",
-  "codex_left7": "71",
-  "codex_surplus": "22",
+  "codex_left5": "50",
+  "codex_left7": "65",
+  "codex_surplus": "16",
   "codex_reset_h": "82",
-  "codex_proj7": "57",
-  "codex_runway_h": "210",
-  "codex_cards": "2"
+  "codex_proj7": "68",
+  "codex_runway_h": "161",
+  "codex_cards": "4"
  },
  "effort": null,
  "claude": {
   "five": {
-   "used": 6.0,
+   "used": 17.0,
    "resets_at": 1795950600.0
   },
   "week": {
-   "used": 5.0,
+   "used": 6.0,
    "resets_at": 1796385600.0
   },
-  "updated_at": 1795939773,
-  "surplus": 21.3
+  "updated_at": 1795941556,
+  "surplus": 20.6
  },
  "codex": {
   "five": {
-   "used": 9.0,
+   "used": 50.0,
    "resets_at": 1795948767.0
   },
   "week": {
-   "used": 29.0,
+   "used": 35.0,
    "resets_at": 1796235083.0
   },
-  "surplus": 22.2
+  "surplus": 16.5
  },
  "cards": [
   {
@@ -100,6 +100,16 @@
   {
    "provider": "claude",
    "expires": "2026-12-11T06:00:00+08:00",
+   "used_at": null
+  },
+  {
+   "provider": "codex",
+   "expires": "2026-12-13T04:20:00+08:00",
+   "used_at": null
+  },
+  {
+   "provider": "codex",
+   "expires": "2026-12-26T13:02:00+08:00",
    "used_at": null
   }
  ],
