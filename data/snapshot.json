@@ -1,5 +1,5 @@
 {
- "generated_at": 1795948814,
+ "generated_at": 1795950621,
  "mode": {
   "mode": "1",
   "hub": "opus",
@@ -11,7 +11,7 @@
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 28% used 6% surplus 22 (tight ≤ -15 or week left < 15; rich ≥ 8); 5h left 83%",
+  "claude: rich — week elapsed 28% used 6% surplus 22 (tight ≤ -15 or week left < 15; rich ≥ 8); 5h left 100%; 5h reset since reading",
   "codex:  rich — 5h left 100% week left 65% surplus 18",
   "matrix: (rich,rich) → mode 1; override - → route delegate"
  ],
@@ -19,12 +19,12 @@
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
-  "claude_left5": "83",
+  "claude_left5": "100",
   "claude_left7": "94",
   "claude_surplus": "22",
   "claude_reset_h": "121",
-  "claude_proj7": "22",
-  "claude_runway_h": "731",
+  "claude_proj7": "21",
+  "claude_runway_h": "739",
   "claude_cards": "1",
   "codex_raw": "rich",
   "codex_policy": "rich",
@@ -32,34 +32,34 @@
   "codex_left5": "100",
   "codex_left7": "65",
   "codex_surplus": "18",
-  "codex_reset_h": "80",
+  "codex_reset_h": "79",
   "codex_proj7": "66",
-  "codex_runway_h": "164",
+  "codex_runway_h": "165",
   "codex_cards": "4"
  },
  "effort": null,
  "claude": {
   "five": {
-   "used": 17.0,
+   "used": 0.0,
    "resets_at": 1795950600.0
   },
   "week": {
    "used": 6.0,
    "resets_at": 1796385600.0
   },
-  "updated_at": 1795948756,
-  "surplus": 21.8
+  "updated_at": 1795950556,
+  "surplus": 22.1
  },
  "codex": {
   "five": {
    "used": 0.0,
-   "resets_at": 1795948767.0
+   "resets_at": 1795968558.0
   },
   "week": {
    "used": 35.0,
    "resets_at": 1796235083.0
   },
-  "surplus": 17.7
+  "surplus": 18.0
  },
  "cards": [
   {
