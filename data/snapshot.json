@@ -1,66 +1,66 @@
 {
- "generated_at": 1796042765,
+ "generated_at": 1796044572,
  "mode": {
   "mode": "1",
   "hub": "opus",
-  "route": "direct",
+  "route": "delegate",
   "subagent": "sonnet",
   "claude": "rich",
   "codex": "rich",
-  "override": "codex5h-low",
-  "card": "codex:expiring"
+  "override": "-",
+  "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 43% used 17% surplus 26 (tight ≤ -15 or week left < 15; rich ≥ 13); 5h left 80%",
-  "codex:  rich — 5h left 29% week left 38% surplus 6",
-  "matrix: (rich,rich) → mode 1; override codex5h-low → route direct",
-  "note:   codex ok → rich（有 4 張卷）"
+  "claude: rich — week elapsed 44% used 18% surplus 26 (tight ≤ -15 or week left < 15; rich ≥ 13); 5h left 79%",
+  "codex:  rich — 5h left 90% week left 98% surplus -2",
+  "matrix: (rich,rich) → mode 1; override - → route delegate",
+  "note:   codex lean → rich（有 3 張卷）"
  ],
  "detail": {
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
-  "claude_left5": "80",
-  "claude_left7": "83",
+  "claude_left5": "79",
+  "claude_left7": "82",
   "claude_surplus": "26",
   "claude_reset_h": "95",
-  "claude_proj7": "39",
-  "claude_runway_h": "355",
+  "claude_proj7": "41",
+  "claude_runway_h": "334",
   "claude_cards": "1",
-  "codex_raw": "ok",
+  "codex_raw": "lean",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
-  "codex_left5": "29",
-  "codex_left7": "38",
-  "codex_surplus": "6",
-  "codex_reset_h": "53",
-  "codex_proj7": "91",
-  "codex_runway_h": "70",
-  "codex_cards": "4"
+  "codex_left5": "90",
+  "codex_left7": "98",
+  "codex_surplus": "-2",
+  "codex_reset_h": "168",
+  "codex_proj7": "-",
+  "codex_runway_h": "-",
+  "codex_cards": "3"
  },
  "effort": null,
  "claude": {
   "five": {
-   "used": 20.0,
+   "used": 21.0,
    "resets_at": 1796049600.0
   },
   "week": {
-   "used": 17.0,
+   "used": 18.0,
    "resets_at": 1796385600.0
   },
-  "updated_at": 1796042752,
-  "surplus": 26.3
+  "updated_at": 1796044559,
+  "surplus": 25.6
  },
  "codex": {
   "five": {
-   "used": 71.0,
-   "resets_at": 1796055522.0
+   "used": 10.0,
+   "resets_at": 1796061873.0
   },
   "week": {
-   "used": 62.0,
-   "resets_at": 1796235083.0
+   "used": 2.0,
+   "resets_at": 1796648673.0
   },
-  "surplus": 6.2
+  "surplus": -1.9
  },
  "cards": [
   {
@@ -86,7 +86,7 @@
   {
    "provider": "codex",
    "expires": "2026-12-01T02:54:00+08:00",
-   "used_at": null
+   "used_at": "2026-11-30T21:04:45+08:00"
   },
   {
    "provider": "codex",
