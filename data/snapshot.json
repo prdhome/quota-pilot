@@ -1,60 +1,66 @@
 {
- "generated_at": 1796169291,
+ "generated_at": 1796171097,
  "mode": {
-  "mode": "5",
+  "mode": "1",
   "hub": "opus",
   "route": "delegate",
   "subagent": "sonnet",
-  "claude": "unknown",
+  "claude": "rich",
   "codex": "rich",
   "override": "-",
   "card": "-"
  },
  "explain": [
-  "claude: unknown — stale 8.9h → default opus",
-  "codex:  rich — 5h left 93% week left 74% surplus -5",
-  "matrix: (unknown,rich) → mode 5; override - → route delegate",
+  "claude: rich — week elapsed 65% used 29% surplus 36 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 86%",
+  "codex:  rich — 5h left 63% week left 69% surplus -10",
+  "matrix: (rich,rich) → mode 1; override - → route delegate",
   "note:   codex lean → rich（有 2 張卷）"
  ],
  "detail": {
-  "claude_raw": "unknown",
-  "claude_policy": "unknown",
-  "claude_fresh": "stale",
+  "claude_raw": "rich",
+  "claude_policy": "rich",
+  "claude_fresh": "fresh",
+  "claude_left5": "86",
+  "claude_left7": "71",
+  "claude_surplus": "36",
+  "claude_reset_h": "60",
+  "claude_proj7": "45",
+  "claude_runway_h": "265",
   "claude_cards": "1",
   "codex_raw": "lean",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
-  "codex_left5": "93",
-  "codex_left7": "74",
-  "codex_surplus": "-5",
+  "codex_left5": "63",
+  "codex_left7": "69",
+  "codex_surplus": "-10",
   "codex_reset_h": "133",
-  "codex_proj7": "125",
-  "codex_runway_h": "99",
+  "codex_proj7": "147",
+  "codex_runway_h": "79",
   "codex_cards": "2"
  },
  "effort": null,
  "claude": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1796137200.0
+   "used": 14.0,
+   "resets_at": 1796185800.0
   },
   "week": {
-   "used": 28.0,
+   "used": 29.0,
    "resets_at": 1796385600.0
   },
-  "updated_at": 1796137190,
-  "surplus": 36.2
+  "updated_at": 1796171047,
+  "surplus": 35.5
  },
  "codex": {
   "five": {
-   "used": 7.0,
+   "used": 37.0,
    "resets_at": 1796185814.0
   },
   "week": {
-   "used": 26.0,
+   "used": 31.0,
    "resets_at": 1796648673.0
   },
-  "surplus": -5.3
+  "surplus": -10.0
  },
  "cards": [
   {
