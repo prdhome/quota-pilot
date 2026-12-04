@@ -1,66 +1,49 @@
 {
- "generated_at": 1796384343,
+ "generated_at": 1796386151,
  "mode": {
-  "mode": "1",
+  "mode": "5",
   "hub": "opus",
-  "route": "direct",
-  "subagent": "opus",
-  "claude": "rich",
+  "route": "delegate",
+  "subagent": "sonnet",
+  "claude": "unknown",
   "codex": "rich",
-  "override": "weekend-claude",
+  "override": "-",
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 100% used 46% surplus 54 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 98%",
-  "codex:  rich — 5h left 100% week left 89% surplus 3",
-  "matrix: (rich,rich) → mode 1; override weekend-claude → route direct",
+  "claude: unknown — unreadable/missing state → default opus",
+  "codex:  rich — 5h left 87% week left 87% surplus 1",
+  "matrix: (unknown,rich) → mode 5; override - → route delegate",
   "note:   codex ok → rich（有 2 張卷）"
  ],
  "detail": {
-  "claude_raw": "rich",
-  "claude_policy": "rich",
-  "claude_fresh": "fresh",
-  "claude_left5": "98",
-  "claude_left7": "54",
-  "claude_surplus": "54",
-  "claude_reset_h": "0",
-  "claude_proj7": "46",
-  "claude_runway_h": "197",
+  "claude_raw": "unknown",
+  "claude_policy": "unknown",
+  "claude_fresh": "missing",
   "claude_cards": "1",
   "codex_raw": "ok",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
-  "codex_left5": "100",
-  "codex_left7": "89",
-  "codex_surplus": "3",
+  "codex_left5": "87",
+  "codex_left7": "87",
+  "codex_surplus": "1",
   "codex_reset_h": "144",
-  "codex_proj7": "78",
-  "codex_runway_h": "193",
+  "codex_proj7": "90",
+  "codex_runway_h": "163",
   "codex_cards": "2"
  },
  "effort": null,
- "claude": {
-  "five": {
-   "used": 2.0,
-   "resets_at": 1796395200.0
-  },
-  "week": {
-   "used": 46.0,
-   "resets_at": 1796385600.0
-  },
-  "updated_at": 1796384317,
-  "surplus": 53.8
- },
+ "claude": null,
  "codex": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1796402149.0
+   "used": 13.0,
+   "resets_at": 1796403429.0
   },
   "week": {
-   "used": 11.0,
+   "used": 13.0,
    "resets_at": 1796903386.0
   },
-  "surplus": 3.2
+  "surplus": 1.5
  },
  "cards": [
   {
