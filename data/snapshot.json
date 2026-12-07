@@ -1,5 +1,5 @@
 {
- "generated_at": 1796631880,
+ "generated_at": 1796633687,
  "mode": {
   "mode": "5",
   "hub": "opus",
@@ -11,7 +11,7 @@
   "card": "-"
  },
  "explain": [
-  "claude: unknown — stale 6.1h → default opus",
+  "claude: unknown — stale 6.6h → default opus",
   "codex:  rich — 5h left 80% week left 74% surplus 8",
   "matrix: (unknown,rich) → mode 5; override - → route delegate",
   "note:   codex ok → rich（有 2 張卷）"
@@ -28,8 +28,8 @@
   "codex_left7": "74",
   "codex_surplus": "8",
   "codex_reset_h": "111",
-  "codex_proj7": "77",
-  "codex_runway_h": "162",
+  "codex_proj7": "76",
+  "codex_runway_h": "163",
   "codex_cards": "2"
  },
  "effort": null,
@@ -43,18 +43,18 @@
    "resets_at": 1796990400.0
   },
   "updated_at": 1796609902,
-  "surplus": 31.7
+  "surplus": 32.0
  },
  "codex": {
   "five": {
    "used": 20.0,
-   "resets_at": 1796639985.0
+   "resets_at": 1796639984.0
   },
   "week": {
    "used": 26.0,
    "resets_at": 1797031814.0
   },
-  "surplus": 7.9
+  "surplus": 8.2
  },
  "cards": [
   {
