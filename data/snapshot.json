@@ -1,5 +1,5 @@
 {
- "generated_at": 1796792807,
+ "generated_at": 1796794614,
  "mode": {
   "mode": "1",
   "hub": "opus",
@@ -11,8 +11,8 @@
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 67% used 19% surplus 48 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 100%; 5h reset since reading",
-  "codex:  rich — 5h left 100% week left 45% surplus 5",
+  "claude: rich — week elapsed 68% used 19% surplus 49 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 100%; 5h reset since reading",
+  "codex:  rich — 5h left 100% week left 45% surplus 6",
   "matrix: (rich,rich) → mode 1; override - → route delegate",
   "note:   codex ok → rich（有 2 張卷）"
  ],
@@ -22,20 +22,20 @@
   "claude_fresh": "fresh",
   "claude_left5": "100",
   "claude_left7": "81",
-  "claude_surplus": "48",
-  "claude_reset_h": "55",
+  "claude_surplus": "49",
+  "claude_reset_h": "54",
   "claude_proj7": "28",
-  "claude_runway_h": "482",
+  "claude_runway_h": "484",
   "claude_cards": "1",
   "codex_raw": "ok",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
   "codex_left5": "100",
   "codex_left7": "45",
-  "codex_surplus": "5",
+  "codex_surplus": "6",
   "codex_reset_h": "66",
-  "codex_proj7": "91",
-  "codex_runway_h": "83",
+  "codex_proj7": "90",
+  "codex_runway_h": "84",
   "codex_cards": "2"
  },
  "effort": null,
@@ -49,18 +49,18 @@
    "resets_at": 1796990400.0
   },
   "updated_at": 1796790541,
-  "surplus": 48.3
+  "surplus": 48.6
  },
  "codex": {
   "five": {
    "used": 0.0,
-   "resets_at": 1796810756.0
+   "resets_at": 1796812557.0
   },
   "week": {
    "used": 55.0,
    "resets_at": 1797031814.0
   },
-  "surplus": 5.5
+  "surplus": 5.8
  },
  "cards": [
   {
