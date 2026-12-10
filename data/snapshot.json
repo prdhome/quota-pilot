@@ -1,5 +1,5 @@
 {
- "generated_at": 1796921098,
+ "generated_at": 1796922904,
  "mode": {
   "mode": "1",
   "hub": "opus",
@@ -11,7 +11,7 @@
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 89% used 26% surplus 63 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 88%",
+  "claude: rich — week elapsed 89% used 0% surplus 89 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 98%",
   "codex:  rich — 5h left 100% week left 32% surplus 14",
   "matrix: (rich,rich) → mode 1; override weekend-claude → route direct",
   "note:   codex ok → rich（有 2 張卷）"
@@ -20,20 +20,20 @@
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
-  "claude_left5": "88",
-  "claude_left7": "74",
-  "claude_surplus": "62",
+  "claude_left5": "98",
+  "claude_left7": "100",
+  "claude_surplus": "89",
   "claude_reset_h": "19",
-  "claude_proj7": "29",
-  "claude_runway_h": "423",
-  "claude_cards": "1",
+  "claude_proj7": "-",
+  "claude_runway_h": "-",
+  "claude_cards": "0",
   "codex_raw": "ok",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
   "codex_left5": "100",
   "codex_left7": "32",
   "codex_surplus": "14",
-  "codex_reset_h": "31",
+  "codex_reset_h": "30",
   "codex_proj7": "83",
   "codex_runway_h": "65",
   "codex_cards": "2"
@@ -41,26 +41,26 @@
  "effort": null,
  "claude": {
   "five": {
-   "used": 12.0,
-   "resets_at": 1796937600.0
+   "used": 2.0,
+   "resets_at": 1796939400.0
   },
   "week": {
-   "used": 26.0,
+   "used": 0.0,
    "resets_at": 1796990400.0
   },
-  "updated_at": 1796921092,
-  "surplus": 62.5
+  "updated_at": 1796922870,
+  "surplus": 88.8
  },
  "codex": {
   "five": {
    "used": 0.0,
-   "resets_at": 1796939081.0
+   "resets_at": 1796940605.0
   },
   "week": {
    "used": 68.0,
    "resets_at": 1797031814.0
   },
-  "surplus": 13.7
+  "surplus": 14.0
  },
  "cards": [
   {
@@ -101,7 +101,7 @@
   {
    "provider": "claude",
    "expires": "2026-12-11T06:00:00+08:00",
-   "used_at": null
+   "used_at": "2026-12-11T00:50:44+08:00"
   },
   {
    "provider": "codex",
