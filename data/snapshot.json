@@ -1,5 +1,5 @@
 {
- "generated_at": 1796944584,
+ "generated_at": 1796946390,
  "mode": {
   "mode": "1",
   "hub": "opus",
@@ -8,12 +8,13 @@
   "claude": "rich",
   "codex": "rich",
   "override": "weekend-claude",
-  "card": "codex:expiring"
+  "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 92% used 3% surplus 89 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 100%; 5h reset since reading",
-  "codex:  rich — 5h left 100% week left 31% surplus 17",
-  "matrix: (rich,rich) → mode 1; override weekend-claude → route direct"
+  "claude: rich — week elapsed 93% used 3% surplus 90 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 100%; 5h reset since reading",
+  "codex:  rich — 5h left 89% week left 29% surplus 15",
+  "matrix: (rich,rich) → mode 1; override weekend-claude → route direct",
+  "note:   codex ok → rich（有 2 張卷）"
  ],
  "detail": {
   "claude_raw": "rich",
@@ -21,20 +22,20 @@
   "claude_fresh": "fresh",
   "claude_left5": "100",
   "claude_left7": "97",
-  "claude_surplus": "89",
-  "claude_reset_h": "13",
-  "claude_proj7": "9",
-  "claude_runway_h": "208",
+  "claude_surplus": "90",
+  "claude_reset_h": "12",
+  "claude_proj7": "8",
+  "claude_runway_h": "224",
   "claude_cards": "0",
-  "codex_raw": "rich",
+  "codex_raw": "ok",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
-  "codex_left5": "100",
-  "codex_left7": "31",
-  "codex_surplus": "17",
+  "codex_left5": "89",
+  "codex_left7": "29",
+  "codex_surplus": "15",
   "codex_reset_h": "24",
-  "codex_proj7": "81",
-  "codex_runway_h": "65",
+  "codex_proj7": "83",
+  "codex_runway_h": "59",
   "codex_cards": "2"
  },
  "effort": null,
@@ -48,18 +49,18 @@
    "resets_at": 1796990400.0
   },
   "updated_at": 1796939370,
-  "surplus": 89.4
+  "surplus": 89.7
  },
  "codex": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1796962505.0
+   "used": 11.0,
+   "resets_at": 1796963413.0
   },
   "week": {
-   "used": 69.0,
+   "used": 71.0,
    "resets_at": 1797031814.0
   },
-  "surplus": 16.6
+  "surplus": 14.9
  },
  "cards": [
   {
