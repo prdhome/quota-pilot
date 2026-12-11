@@ -1,40 +1,40 @@
 {
- "generated_at": 1796989753,
+ "generated_at": 1796991559,
  "mode": {
   "mode": "1",
   "hub": "opus",
-  "route": "direct",
-  "subagent": "opus",
+  "route": "delegate",
+  "subagent": "sonnet",
   "claude": "rich",
   "codex": "rich",
-  "override": "weekend-claude",
+  "override": "-",
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 100% used 15% surplus 85 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 100%; 5h reset since reading",
-  "codex:  rich — 5h left 100% week left 24% surplus 17",
-  "matrix: (rich,rich) → mode 1; override weekend-claude → route direct"
+  "claude: rich — week elapsed 0% used 0% surplus 0 (tight ≤ -15 or week left < 15; rich ≥ 0); 5h left 100%; 7d reset since reading, 5h reset since reading",
+  "codex:  rich — 5h left 95% week left 23% surplus 16",
+  "matrix: (rich,rich) → mode 1; override - → route delegate"
  ],
  "detail": {
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
   "claude_left5": "100",
-  "claude_left7": "85",
-  "claude_surplus": "85",
-  "claude_reset_h": "0",
-  "claude_proj7": "15",
-  "claude_runway_h": "108",
+  "claude_left7": "100",
+  "claude_surplus": "0",
+  "claude_reset_h": "168",
+  "claude_proj7": "-",
+  "claude_runway_h": "-",
   "claude_cards": "0",
   "codex_raw": "rich",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
-  "codex_left5": "100",
-  "codex_left7": "24",
-  "codex_surplus": "17",
-  "codex_reset_h": "12",
+  "codex_left5": "95",
+  "codex_left7": "23",
+  "codex_surplus": "16",
+  "codex_reset_h": "11",
   "codex_proj7": "82",
-  "codex_runway_h": "49",
+  "codex_runway_h": "47",
   "codex_cards": "2"
  },
  "effort": null,
@@ -44,22 +44,22 @@
    "resets_at": 1796982000.0
   },
   "week": {
-   "used": 15.0,
+   "used": 0.0,
    "resets_at": 1796990400.0
   },
   "updated_at": 1796981945,
-  "surplus": 84.9
+  "surplus": 0.2
  },
  "codex": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1797007464.0
+   "used": 5.0,
+   "resets_at": 1797007501.0
   },
   "week": {
-   "used": 76.0,
+   "used": 77.0,
    "resets_at": 1797031814.0
   },
-  "surplus": 17.0
+  "surplus": 16.3
  },
  "cards": [
   {
