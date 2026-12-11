@@ -1,5 +1,5 @@
 {
- "generated_at": 1797018661,
+ "generated_at": 1797020468,
  "mode": {
   "mode": "1",
   "hub": "opus",
@@ -7,13 +7,13 @@
   "subagent": "sonnet",
   "claude": "rich",
   "codex": "rich",
-  "override": "-",
+  "override": "weekend-codex",
   "card": "-"
  },
  "explain": [
   "claude: rich — week elapsed 5% used 0% surplus 5 (tight ≤ -15 or week left < 15; rich ≥ 1); 5h left 100%; 5h reset since reading",
   "codex:  rich — 5h left 88% week left 22% surplus 20",
-  "matrix: (rich,rich) → mode 1; override - → route delegate"
+  "matrix: (rich,rich) → mode 1; override weekend-codex → route delegate"
  ],
  "detail": {
   "claude_raw": "rich",
@@ -32,8 +32,8 @@
   "codex_left5": "88",
   "codex_left7": "22",
   "codex_surplus": "20",
-  "codex_reset_h": "4",
-  "codex_proj7": "80",
+  "codex_reset_h": "3",
+  "codex_proj7": "79",
   "codex_runway_h": "46",
   "codex_cards": "2"
  },
@@ -48,7 +48,7 @@
    "resets_at": 1797595200.0
   },
   "updated_at": 1797010191,
-  "surplus": 4.7
+  "surplus": 5.0
  },
  "codex": {
   "five": {
@@ -59,7 +59,7 @@
    "used": 78.0,
    "resets_at": 1797031814.0
   },
-  "surplus": 19.8
+  "surplus": 20.1
  },
  "cards": [
   {
