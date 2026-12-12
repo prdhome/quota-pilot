@@ -1,5 +1,5 @@
 {
- "generated_at": 1797092736,
+ "generated_at": 1797094543,
  "mode": {
   "mode": "1",
   "hub": "opus",
@@ -11,56 +11,56 @@
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 17% used 9% surplus 8 (tight ≤ -15 or week left < 15; rich ≥ 5); 5h left 100%; 5h reset since reading",
-  "codex:  rich — 5h left 100% week left 96% surplus 2",
+  "claude: rich — week elapsed 17% used 9% surplus 8 (tight ≤ -15 or week left < 15; rich ≥ 5); 5h left 97%",
+  "codex:  rich — 5h left 85% week left 93% surplus -0",
   "matrix: (rich,rich) → mode 1; override - → route delegate",
-  "note:   codex ok → rich（有 2 張卷）"
+  "note:   codex lean → rich（有 2 張卷）"
  ],
  "detail": {
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
-  "claude_left5": "100",
+  "claude_left5": "97",
   "claude_left7": "91",
   "claude_surplus": "8",
-  "claude_reset_h": "140",
-  "claude_proj7": "53",
-  "claude_runway_h": "287",
+  "claude_reset_h": "139",
+  "claude_proj7": "52",
+  "claude_runway_h": "292",
   "claude_cards": "0",
-  "codex_raw": "ok",
+  "codex_raw": "lean",
   "codex_policy": "rich",
   "codex_fresh": "fresh",
-  "codex_left5": "100",
-  "codex_left7": "96",
-  "codex_surplus": "2",
+  "codex_left5": "85",
+  "codex_left7": "93",
+  "codex_surplus": "-0",
   "codex_reset_h": "157",
-  "codex_proj7": "63",
-  "codex_runway_h": "256",
+  "codex_proj7": "105",
+  "codex_runway_h": "149",
   "codex_cards": "2"
  },
  "effort": null,
  "claude": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1797086400.0
+   "used": 3.0,
+   "resets_at": 1797111000.0
   },
   "week": {
    "used": 9.0,
    "resets_at": 1797595200.0
   },
-  "updated_at": 1797086364,
-  "surplus": 7.9
+  "updated_at": 1797094524,
+  "surplus": 8.2
  },
  "codex": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1797110498.0
+   "used": 15.0,
+   "resets_at": 1797111001.0
   },
   "week": {
-   "used": 4.0,
+   "used": 7.0,
    "resets_at": 1797659102.0
   },
-  "surplus": 2.4
+  "surplus": -0.3
  },
  "cards": [
   {
