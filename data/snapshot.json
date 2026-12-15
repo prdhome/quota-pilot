@@ -1,30 +1,24 @@
 {
- "generated_at": 1797327625,
+ "generated_at": 1797329432,
  "mode": {
-  "mode": "2",
+  "mode": "6",
   "hub": "opus",
   "route": "cost",
   "subagent": "sonnet",
-  "claude": "rich",
+  "claude": "unknown",
   "codex": "ok",
   "override": "-",
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 56% used 24% surplus 32 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 100%; 5h reset since reading",
+  "claude: unknown — stale 6.0h → default opus",
   "codex:  ok — 5h left 93% week left 66% surplus 11",
-  "matrix: (rich,ok) → mode 2; override - → route cost"
+  "matrix: (unknown,ok) → mode 6; override - → route cost"
  ],
  "detail": {
-  "claude_raw": "rich",
-  "claude_policy": "rich",
-  "claude_fresh": "fresh",
-  "claude_left5": "100",
-  "claude_left7": "76",
-  "claude_surplus": "32",
-  "claude_reset_h": "74",
-  "claude_proj7": "43",
-  "claude_runway_h": "297",
+  "claude_raw": "unknown",
+  "claude_policy": "unknown",
+  "claude_fresh": "stale",
   "claude_cards": "0",
   "codex_raw": "ok",
   "codex_policy": "ok",
@@ -34,7 +28,7 @@
   "codex_surplus": "11",
   "codex_reset_h": "92",
   "codex_proj7": "75",
-  "codex_runway_h": "147",
+  "codex_runway_h": "148",
   "codex_cards": "1"
  },
  "effort": null,
@@ -48,7 +42,7 @@
    "resets_at": 1797595200.0
   },
   "updated_at": 1797307741,
-  "surplus": 31.8
+  "surplus": 32.1
  },
  "codex": {
   "five": {
@@ -59,7 +53,7 @@
    "used": 34.0,
    "resets_at": 1797659102.0
   },
-  "surplus": 11.2
+  "surplus": 11.5
  },
  "cards": [
   {
