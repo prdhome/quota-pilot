@@ -1,35 +1,41 @@
 {
- "generated_at": 1797594290,
+ "generated_at": 1797596097,
  "mode": {
-  "mode": "6",
+  "mode": "2",
   "hub": "opus",
   "route": "cost",
   "subagent": "sonnet",
-  "claude": "unknown",
+  "claude": "rich",
   "codex": "ok",
   "override": "-",
   "card": "-"
  },
  "explain": [
-  "claude: unknown — stale 20.9h → default opus",
-  "codex:  ok — 5h left 100% week left 93% surplus -0",
-  "matrix: (unknown,ok) → mode 6; override - → route cost",
+  "claude: rich — week elapsed 0% used 0% surplus 0 (tight ≤ -15 or week left < 15; rich ≥ 0); 5h left 100%; 7d reset since reading, 5h reset since reading",
+  "codex:  ok — 5h left 83% week left 90% surplus -3",
+  "matrix: (rich,ok) → mode 2; override - → route cost",
   "note:   codex lean → ok（有 1 張卷）"
  ],
  "detail": {
-  "claude_raw": "unknown",
-  "claude_policy": "unknown",
-  "claude_fresh": "stale",
+  "claude_raw": "rich",
+  "claude_policy": "rich",
+  "claude_fresh": "stale-partial",
+  "claude_left5": "100",
+  "claude_left7": "100",
+  "claude_surplus": "0",
+  "claude_reset_h": "168",
+  "claude_proj7": "-",
+  "claude_runway_h": "-",
   "claude_cards": "0",
   "codex_raw": "lean",
   "codex_policy": "ok",
   "codex_fresh": "fresh",
-  "codex_left5": "100",
-  "codex_left7": "93",
-  "codex_surplus": "-0",
-  "codex_reset_h": "157",
-  "codex_proj7": "105",
-  "codex_runway_h": "148",
+  "codex_left5": "83",
+  "codex_left7": "90",
+  "codex_surplus": "-3",
+  "codex_reset_h": "156",
+  "codex_proj7": "144",
+  "codex_runway_h": "105",
   "codex_cards": "1"
  },
  "effort": null,
@@ -39,22 +45,22 @@
    "resets_at": 1797519000.0
   },
   "week": {
-   "used": 36.0,
+   "used": 0.0,
    "resets_at": 1797595200.0
   },
   "updated_at": 1797518978,
-  "surplus": 63.8
+  "surplus": 0.1
  },
  "codex": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1797612010.0
+   "used": 17.0,
+   "resets_at": 1797612295.0
   },
   "week": {
-   "used": 7.0,
+   "used": 10.0,
    "resets_at": 1798158914.0
   },
-  "surplus": -0.4
+  "surplus": -3.1
  },
  "cards": [
   {
