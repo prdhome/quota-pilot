@@ -1,5 +1,5 @@
 {
- "generated_at": 1798202443,
+ "generated_at": 1798204250,
  "mode": {
   "mode": "6",
   "hub": "opus",
@@ -26,7 +26,7 @@
   "codex_left5": "90",
   "codex_left7": "23",
   "codex_surplus": "3",
-  "codex_reset_h": "34",
+  "codex_reset_h": "33",
   "codex_proj7": "96",
   "codex_runway_h": "40",
   "codex_cards": "1"
@@ -42,7 +42,7 @@
    "used": 77.0,
    "resets_at": 1798324424.0
   },
-  "surplus": 2.8
+  "surplus": 3.1
  },
  "cards": [
   {
