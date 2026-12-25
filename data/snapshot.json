@@ -1,5 +1,5 @@
 {
- "generated_at": 1798168100,
+ "generated_at": 1798169908,
  "mode": {
   "mode": "2",
   "hub": "opus",
@@ -11,25 +11,25 @@
   "card": "codex:expiring"
  },
  "explain": [
-  "claude: rich — week elapsed 95% used 43% surplus 52 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 89%",
-  "codex:  ok — 5h left 77% week left 27% surplus 1",
+  "claude: rich — week elapsed 95% used 44% surplus 51 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 79%",
+  "codex:  ok — 5h left 73% week left 27% surplus 1",
   "matrix: (rich,ok) → mode 2; override weekend-claude → route direct"
  ],
  "detail": {
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
-  "claude_left5": "89",
-  "claude_left7": "57",
-  "claude_surplus": "52",
-  "claude_reset_h": "9",
-  "claude_proj7": "45",
-  "claude_runway_h": "211",
+  "claude_left5": "79",
+  "claude_left7": "56",
+  "claude_surplus": "51",
+  "claude_reset_h": "8",
+  "claude_proj7": "46",
+  "claude_runway_h": "203",
   "claude_cards": "0",
   "codex_raw": "ok",
   "codex_policy": "ok",
   "codex_fresh": "fresh",
-  "codex_left5": "77",
+  "codex_left5": "73",
   "codex_left7": "27",
   "codex_surplus": "1",
   "codex_reset_h": "43",
@@ -40,26 +40,26 @@
  "effort": null,
  "claude": {
   "five": {
-   "used": 11.0,
+   "used": 21.0,
    "resets_at": 1798173000.0
   },
   "week": {
-   "used": 43.0,
+   "used": 44.0,
    "resets_at": 1798200000.0
   },
-  "updated_at": 1798168068,
-  "surplus": 51.7
+  "updated_at": 1798169906,
+  "surplus": 51.0
  },
  "codex": {
   "five": {
-   "used": 23.0,
-   "resets_at": 1798173015.0
+   "used": 27.0,
+   "resets_at": 1798173016.0
   },
   "week": {
    "used": 73.0,
    "resets_at": 1798324424.0
   },
-  "surplus": 1.2
+  "surplus": 1.5
  },
  "cards": [
   {
