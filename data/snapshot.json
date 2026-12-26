@@ -1,5 +1,5 @@
 {
- "generated_at": 1798298230,
+ "generated_at": 1798300038,
  "mode": {
   "mode": "6",
   "hub": "opus",
@@ -11,8 +11,8 @@
   "card": "-"
  },
  "explain": [
-  "claude: unknown — stale 10.3h → default opus",
-  "codex:  ok — 5h left 86% week left 91% surplus 0",
+  "claude: unknown — stale 10.8h → default opus",
+  "codex:  ok — 5h left 86% week left 91% surplus 1",
   "matrix: (unknown,ok) → mode 6; override - → route cost"
  ],
  "detail": {
@@ -25,10 +25,10 @@
   "codex_fresh": "fresh",
   "codex_left5": "86",
   "codex_left7": "91",
-  "codex_surplus": "0",
+  "codex_surplus": "1",
   "codex_reset_h": "152",
-  "codex_proj7": "97",
-  "codex_runway_h": "157",
+  "codex_proj7": "94",
+  "codex_runway_h": "162",
   "codex_cards": "0"
  },
  "effort": null,
@@ -42,7 +42,7 @@
    "resets_at": 1798804800.0
   },
   "updated_at": 1798261176,
-  "surplus": 16.2
+  "surplus": 16.5
  },
  "codex": {
   "five": {
@@ -53,7 +53,7 @@
    "used": 9.0,
    "resets_at": 1798847104.0
   },
-  "surplus": 0.2
+  "surplus": 0.5
  },
  "cards": [
   {
