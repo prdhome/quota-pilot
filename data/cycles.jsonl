@@ -34,3 +34,4 @@
 {"p": "claude", "kind": "zero", "t": 1798180753, "left": 56.0}
 {"p": "claude", "kind": "end", "t": 1798200038, "left": 99.0, "gap_h": 0.3}
 {"p": "codex", "kind": "reopen", "t": 1798240398, "left": 17.0}
+{"p": "codex", "kind": "reopen", "t": 1798336183, "left": 84.0}
