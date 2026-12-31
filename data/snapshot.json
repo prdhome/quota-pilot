@@ -1,65 +1,65 @@
 {
- "generated_at": 1798731317,
+ "generated_at": 1798733125,
  "mode": {
-  "mode": "2",
+  "mode": "3",
   "hub": "opus",
   "route": "direct",
   "subagent": "opus",
   "claude": "rich",
-  "codex": "ok",
+  "codex": "lean",
   "override": "weekend-claude",
   "card": "-"
  },
  "explain": [
-  "claude: rich — week elapsed 88% used 15% surplus 73 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 100%; 5h reset since reading",
-  "codex:  ok — 5h left 84% week left 80% surplus 2",
-  "matrix: (rich,ok) → mode 2; override weekend-claude → route direct"
+  "claude: rich — week elapsed 88% used 15% surplus 73 (tight ≤ -15 or week left < 15; rich ≥ 15); 5h left 95%",
+  "codex:  lean — 5h left 50% week left 74% surplus -3",
+  "matrix: (rich,lean) → mode 3; override weekend-claude → route direct"
  ],
  "detail": {
   "claude_raw": "rich",
   "claude_policy": "rich",
   "claude_fresh": "fresh",
-  "claude_left5": "100",
+  "claude_left5": "95",
   "claude_left7": "85",
   "claude_surplus": "73",
   "claude_reset_h": "20",
   "claude_proj7": "17",
-  "claude_runway_h": "836",
+  "claude_runway_h": "839",
   "claude_cards": "0",
-  "codex_raw": "ok",
-  "codex_policy": "ok",
+  "codex_raw": "lean",
+  "codex_policy": "lean",
   "codex_fresh": "fresh",
-  "codex_left5": "84",
-  "codex_left7": "80",
-  "codex_surplus": "2",
+  "codex_left5": "50",
+  "codex_left7": "74",
+  "codex_surplus": "-3",
   "codex_reset_h": "130",
-  "codex_proj7": "89",
-  "codex_runway_h": "151",
+  "codex_proj7": "115",
+  "codex_runway_h": "109",
   "codex_cards": "0"
  },
  "effort": null,
  "claude": {
   "five": {
-   "used": 0.0,
-   "resets_at": 1798731000.0
+   "used": 5.0,
+   "resets_at": 1798749600.0
   },
   "week": {
    "used": 15.0,
    "resets_at": 1798804800.0
   },
-  "updated_at": 1798730978,
-  "surplus": 72.9
+  "updated_at": 1798733077,
+  "surplus": 73.1
  },
  "codex": {
   "five": {
-   "used": 16.0,
+   "used": 50.0,
    "resets_at": 1798735489.0
   },
   "week": {
-   "used": 20.0,
+   "used": 26.0,
    "resets_at": 1799200597.0
   },
-  "surplus": 2.4
+  "surplus": -3.3
  },
  "cards": [
   {
