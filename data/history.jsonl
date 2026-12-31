@@ -623,3 +623,4 @@
 {"t": 1798751198, "mode": 3, "route": "direct", "hub": "opus", "override": "weekend-claude", "card": "-", "ct": "rich", "xt": "lean", "cr": 1798804800.0, "xr": 1799200597.0, "c5": 0.0, "c7": 16.0, "cs": 75.1, "x5": 15.0, "x7": 30.0, "xs": -4.3}
 {"t": 1798753005, "mode": 3, "route": "direct", "hub": "opus", "override": "weekend-claude", "card": "-", "ct": "rich", "xt": "lean", "cr": 1798804800.0, "xr": 1799200597.0, "c5": 0.0, "c7": 16.0, "cs": 75.4, "x5": 15.0, "x7": 30.0, "xs": -4.0}
 {"t": 1798754812, "mode": 3, "route": "direct", "hub": "opus", "override": "weekend-claude", "card": "-", "ct": "rich", "xt": "lean", "cr": 1798804800.0, "xr": 1799200597.0, "c5": 0.0, "c7": 16.0, "cs": 75.7, "x5": 15.0, "x7": 30.0, "xs": -3.7}
+{"t": 1798756619, "mode": 7, "route": "cost", "hub": "opus", "override": "-", "card": "-", "ct": "unknown", "xt": "lean", "cr": 1798804800.0, "xr": 1799200597.0, "c5": 0.0, "c7": 16.0, "cs": 76.0, "x5": 15.0, "x7": 30.0, "xs": -3.4}
