@@ -1,5 +1,5 @@
 {
- "generated_at": 1798780114,
+ "generated_at": 1798781921,
  "mode": {
   "mode": "6",
   "hub": "opus",
@@ -11,7 +11,7 @@
   "card": "-"
  },
  "explain": [
-  "claude: unknown — stale 12.7h → default opus",
+  "claude: unknown — stale 13.2h → default opus",
   "codex:  ok — 5h left 94% week left 99% surplus 0",
   "matrix: (unknown,ok) → mode 6; override - → route cost"
  ],
@@ -27,8 +27,8 @@
   "codex_left7": "99",
   "codex_surplus": "0",
   "codex_reset_h": "166",
-  "codex_proj7": "85",
-  "codex_runway_h": "196",
+  "codex_proj7": "68",
+  "codex_runway_h": "245",
   "codex_cards": "0"
  },
  "effort": null,
@@ -42,7 +42,7 @@
    "resets_at": 1798804800.0
   },
   "updated_at": 1798734333,
-  "surplus": 79.9
+  "surplus": 80.2
  },
  "codex": {
   "five": {
@@ -53,7 +53,7 @@
    "used": 1.0,
    "resets_at": 1799377794.0
   },
-  "surplus": 0.2
+  "surplus": 0.5
  },
  "cards": [
   {
