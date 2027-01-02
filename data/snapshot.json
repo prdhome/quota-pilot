@@ -1,5 +1,5 @@
 {
- "generated_at": 1798857824,
+ "generated_at": 1798859632,
  "mode": {
   "mode": "2",
   "hub": "opus",
@@ -24,7 +24,7 @@
   "claude_surplus": "8",
   "claude_reset_h": "153",
   "claude_proj7": "11",
-  "claude_runway_h": "1458",
+  "claude_runway_h": "1508",
   "claude_cards": "0",
   "codex_raw": "ok",
   "codex_policy": "ok",
@@ -33,8 +33,8 @@
   "codex_left7": "90",
   "codex_surplus": "4",
   "codex_reset_h": "144",
-  "codex_proj7": "71",
-  "codex_runway_h": "212",
+  "codex_proj7": "70",
+  "codex_runway_h": "217",
   "codex_cards": "0"
  },
  "effort": null,
@@ -47,8 +47,8 @@
    "used": 1.0,
    "resets_at": 1799409600.0
   },
-  "updated_at": 1798857822,
-  "surplus": 7.8
+  "updated_at": 1798859622,
+  "surplus": 8.1
  },
  "codex": {
   "five": {
@@ -59,7 +59,7 @@
    "used": 10.0,
    "resets_at": 1799377794.0
   },
-  "surplus": 4.0
+  "surplus": 4.3
  },
  "cards": [
   {
